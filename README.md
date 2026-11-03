@@ -8,6 +8,7 @@ Projeto final sobre a matéria desenvolvimento Web II
 - IntelliJ  (Ou da sua preferência).
 - Eclipce
 - Spring Security
+- GIT HUB
 
 # Tecnologias Back-end
 
