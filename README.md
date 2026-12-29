@@ -6,7 +6,7 @@ Projeto final sobre a matéria desenvolvimento Web II
 - PostgreSQL
 - SpringBoot
 - Java
-- IntelliJ  (Ou da sua preferência).
+- IntelliJ.
 - Eclipce
 - Spring Security
 - GIT HUB
